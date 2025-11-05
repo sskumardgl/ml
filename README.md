@@ -1,5 +1,5 @@
 
-# mlops-fasttrack 🚀
+mlops-fasttrack 🚀
 End-to-end MLOps Project using:
 - DVC for data versioning  
 - MLflow for experiment tracking  
